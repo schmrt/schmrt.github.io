@@ -1,0 +1,201 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <!-- Google Analytics (loaded through Google Tag Manager) -->
+    <script
+      async
+      src="https://www.googletagmanager.com/gtm.js?id=GTM-5VQBN2PX"
+    ></script>
+    <script>
+      window.dataLayer = window.dataLayer || [];
+      function gtag() {
+        dataLayer.push(arguments);
+      }
+      gtag("js", new Date());
+    </script>
+
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Roomwright | Ryan Schmelter</title>
+    <meta name="author" content="Ryan Schmelter" />
+    <meta
+      name="description"
+      content="Roomwright is a free room planner that runs in the browser. Draw a room, place furniture, hang picture frames, and walk through it in 3D."
+    />
+    <meta
+      name="keywords"
+      content="Roomwright, room planner, floor plan, interior layout, furniture layout, picture frame layout, 3D room, JavaScript"
+    />
+
+    <!-- Site icons -->
+    <link rel="icon" href="images/icons/favicon-32.png" sizes="32x32" type="image/png" />
+    <link rel="icon" href="images/icons/favicon.svg" type="image/svg+xml" />
+    <link rel="apple-touch-icon" href="images/icons/apple-touch-icon.png" />
+
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Archivo:wght@600;800&amp;display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="css/style.css" />
+    <script src="js/main.js" defer></script>
+  </head>
+  <body>
+    <a class="skip-link" href="#main">Skip to content</a>
+
+    <header class="site-header">
+      <a class="brand" href="index.html" aria-label="Ryan Schmelter, home">
+        <img class="logo logo--small" src="images/icons/favicon.svg" alt="" width="36" height="36" />
+        <span class="brand__name">Ryan Schmelter</span>
+      </a>
+      <button class="nav-toggle" type="button" aria-expanded="false" aria-controls="site-nav">Menu</button>
+      <nav class="nav" id="site-nav" aria-label="Main">
+        <ul>
+          <li><a href="index.html">Home</a></li>
+          <li><a href="photography.html">Photography</a></li>
+          <li><a href="blog.html">Blog</a></li>
+          <li><a href="roomwright.html" aria-current="page">Roomwright</a></li>
+        </ul>
+      </nav>
+    </header>
+
+    <main id="main">
+      <section class="page-intro">
+        <p class="eyebrow">03 &middot; Personal project</p>
+        <h1 class="page-title">Roomwright</h1>
+        <p class="lede">
+          A room planner that runs in your browser. Draw the room, furnish it,
+          hang your art, then walk through it in 3D before you move a single
+          couch.
+        </p>
+        <div class="button-row">
+          <a class="button button--solid" href="roomwright/index.html">Open Roomwright</a>
+          <a class="button" href="https://github.com/schmrt/schmrt.github.io/tree/main/roomwright">View the source</a>
+        </div>
+      </section>
+
+      <section class="section" aria-label="Screenshot">
+        <figure class="screenshot">
+          <img
+            src="images/roomwright-plan.jpg"
+            alt="Roomwright's plan view of an L-shaped living room with a sofa, rug, coffee table, armchair, dining table with four chairs and a desk. Room settings are on the left and a room summary on the right."
+            width="1600"
+            height="1000"
+          />
+          <figcaption>The sample living room that opens the first time you visit.</figcaption>
+        </figure>
+      </section>
+
+      <section class="section" aria-labelledby="features-title">
+        <h2 class="section__title" id="features-title">What it does</h2>
+        <ul class="features">
+          <li class="feature">
+            <h3>Draw any room</h3>
+            <p>
+              Start from a rectangle, L, T or bay-window shape, or trace your
+              own outline. Add windows, doors and outlets to any wall.
+            </p>
+          </li>
+          <li class="feature">
+            <h3>Furnish it</h3>
+            <p>
+              Place sofas, tables, beds and rugs at their real sizes. Pieces
+              snap to walls and turn red when they overlap.
+            </p>
+          </li>
+          <li class="feature">
+            <h3>Hang picture frames</h3>
+            <p>
+              Look at one wall head-on and get suggested frame layouts centered
+              over the furniture below them.
+            </p>
+          </li>
+          <li class="feature">
+            <h3>Walk through it</h3>
+            <p>
+              Switch to 3D to orbit the room, or walk through it at eye height
+              to check that it feels right.
+            </p>
+          </li>
+        </ul>
+      </section>
+
+      <section class="section split">
+        <div>
+          <h2 class="section__title">Keyboard shortcuts</h2>
+          <div class="table-wrap">
+            <table class="shortcuts">
+              <caption>
+                On a Mac, use <kbd>&#8984;</kbd> in place of <kbd>Ctrl</kbd>.
+              </caption>
+              <thead>
+                <tr>
+                  <th scope="col">Keys</th>
+                  <th scope="col">What they do</th>
+                </tr>
+              </thead>
+              <tbody>
+                <tr>
+                  <th scope="row"><kbd>Ctrl</kbd> + <kbd>Z</kbd></th>
+                  <td>Undo</td>
+                </tr>
+                <tr>
+                  <th scope="row"><kbd>Ctrl</kbd> + <kbd>Shift</kbd> + <kbd>Z</kbd></th>
+                  <td>Redo (<kbd>Ctrl</kbd> + <kbd>Y</kbd> also works)</td>
+                </tr>
+                <tr>
+                  <th scope="row"><kbd>Ctrl</kbd> + <kbd>D</kbd></th>
+                  <td>Duplicate the selected piece</td>
+                </tr>
+                <tr>
+                  <th scope="row"><kbd>R</kbd></th>
+                  <td>Rotate 90&deg; (<kbd>Shift</kbd> + <kbd>R</kbd> rotates 15&deg;)</td>
+                </tr>
+                <tr>
+                  <th scope="row">Arrow keys</th>
+                  <td>Nudge the selected piece 1&nbsp;in, or 10&nbsp;in with <kbd>Shift</kbd></td>
+                </tr>
+                <tr>
+                  <th scope="row"><kbd>Delete</kbd></th>
+                  <td>Remove the selected piece</td>
+                </tr>
+                <tr>
+                  <th scope="row"><kbd>Enter</kbd></th>
+                  <td>Finish drawing a room outline</td>
+                </tr>
+                <tr>
+                  <th scope="row"><kbd>Esc</kbd></th>
+                  <td>Stop drawing, or clear the selection</td>
+                </tr>
+                <tr>
+                  <th scope="row"><kbd>W</kbd> <kbd>A</kbd> <kbd>S</kbd> <kbd>D</kbd></th>
+                  <td>Move in 3D walk mode (hold <kbd>Shift</kbd> to go faster)</td>
+                </tr>
+              </tbody>
+            </table>
+          </div>
+        </div>
+
+        <aside class="aside-box" aria-labelledby="built-title">
+          <h2 id="built-title">How it's built</h2>
+          <p>
+            Plain HTML, CSS and JavaScript modules, with no build step. The 3D
+            view uses three.js, which loads only the first time you open it.
+          </p>
+          <ul>
+            <li>Your plan saves automatically in your browser.</li>
+            <li>Save several designs, or export one as text to back it up.</li>
+            <li>Works in feet and inches or meters.</li>
+          </ul>
+          <p>Roomwright works best on a laptop or desktop with a mouse.</p>
+        </aside>
+      </section>
+    </main>
+
+    <footer class="site-footer">
+      <p>&copy; <span id="year">2026</span> Ryan Schmelter. All rights reserved.</p>
+      <p>Contact: <a class="text-link" href="https://github.com/schmrt">github.com/schmrt</a></p>
+    </footer>
+  </body>
+</html>

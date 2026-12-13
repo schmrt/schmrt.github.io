@@ -1,0 +1,381 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <!-- Google Analytics (loaded through Google Tag Manager) -->
+    <script
+      async
+      src="https://www.googletagmanager.com/gtm.js?id=GTM-5VQBN2PX"
+    ></script>
+    <script>
+      window.dataLayer = window.dataLayer || [];
+      function gtag() {
+        dataLayer.push(arguments);
+      }
+      gtag("js", new Date());
+    </script>
+
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Photography | Ryan Schmelter</title>
+    <meta name="author" content="Ryan Schmelter" />
+    <meta
+      name="description"
+      content="Photography by Ryan Schmelter: motorsport, downhill mountain biking, landscapes and night skies, and black and white film."
+    />
+    <meta
+      name="keywords"
+      content="Ryan Schmelter, photography, photo gallery, motorsport photography, Formula Drift, downhill mountain biking, Moab, astrophotography, film photography"
+    />
+
+    <!-- Site icons -->
+    <link rel="icon" href="images/icons/favicon-32.png" sizes="32x32" type="image/png" />
+    <link rel="icon" href="images/icons/favicon.svg" type="image/svg+xml" />
+    <link rel="apple-touch-icon" href="images/icons/apple-touch-icon.png" />
+
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Archivo:wght@600;800&amp;display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="css/style.css" />
+    <script src="js/main.js" defer></script>
+  </head>
+  <body>
+    <a class="skip-link" href="#main">Skip to content</a>
+
+    <header class="site-header">
+      <a class="brand" href="index.html" aria-label="Ryan Schmelter, home">
+        <img class="logo logo--small" src="images/icons/favicon.svg" alt="" width="36" height="36" />
+        <span class="brand__name">Ryan Schmelter</span>
+      </a>
+      <button class="nav-toggle" type="button" aria-expanded="false" aria-controls="site-nav">Menu</button>
+      <nav class="nav" id="site-nav" aria-label="Main">
+        <ul>
+          <li><a href="index.html">Home</a></li>
+          <li><a href="photography.html" aria-current="page">Photography</a></li>
+          <li><a href="blog.html">Blog</a></li>
+          <li><a href="roomwright.html">Roomwright</a></li>
+        </ul>
+      </nav>
+    </header>
+
+    <main id="main">
+      <section class="page-intro">
+        <p class="eyebrow">01 &middot; Photography</p>
+        <h1 class="page-title">Photography</h1>
+        <p class="lede">
+          Racing, trails, night skies and a few rolls of film. Select a photo
+          to see it larger.
+        </p>
+      </section>
+
+      <section class="section" aria-labelledby="gallery-title">
+        <h2 class="visually-hidden" id="gallery-title">Gallery</h2>
+
+        <!-- Filter buttons (shown only when JavaScript is running) -->
+        <div class="filters">
+          <div class="filters__buttons" role="group" aria-label="Show photos by category">
+            <button class="filter" type="button" data-filter="all" aria-pressed="true">All</button>
+            <button class="filter" type="button" data-filter="motorsport" aria-pressed="false">Motorsport</button>
+            <button class="filter" type="button" data-filter="downhill" aria-pressed="false">Downhill</button>
+            <button class="filter" type="button" data-filter="outdoors" aria-pressed="false">Outdoors</button>
+            <button class="filter" type="button" data-filter="film" aria-pressed="false">Film</button>
+          </div>
+          <p class="filters__status" id="filter-status" aria-live="polite"></p>
+        </div>
+
+        <!--
+          One <li> per photo. Thumbnails (800px) are in images/gallery/thumbs/,
+          the larger versions (2000px) in images/gallery/large/.
+          data-category must match one of the filter buttons above.
+        -->
+        <ul class="gallery" id="gallery">
+          <li class="gallery__item" data-category="outdoors">
+            <figure>
+              <a href="images/gallery/large/outdoors-01.jpg">
+                <img src="images/gallery/thumbs/outdoors-01.jpg" alt="Sea cliffs covered in green grass dropping into the deep blue Atlantic, with a small stone tower on the far headland" width="800" height="427" loading="lazy" />
+              </a>
+              <figcaption>Cliffs of Moher, Ireland, 2024</figcaption>
+            </figure>
+          </li>
+          <li class="gallery__item" data-category="motorsport">
+            <figure>
+              <a href="images/gallery/large/motorsport-01.jpg">
+                <img src="images/gallery/thumbs/motorsport-01.jpg" alt="Blue and white Nissan Z drift car sliding sideways, rear tires pouring out white smoke" width="800" height="343" loading="lazy" />
+              </a>
+              <figcaption>Formula Drift, 2024</figcaption>
+            </figure>
+          </li>
+          <li class="gallery__item" data-category="downhill">
+            <figure>
+              <a href="images/gallery/large/downhill-01.jpg">
+                <img src="images/gallery/thumbs/downhill-01.jpg" alt="Mountain biker in a white helmet in mid-air over a jump in an aspen forest, the bike tipped sideways" width="800" height="534" loading="lazy" />
+              </a>
+              <figcaption>Pro downhill race</figcaption>
+            </figure>
+          </li>
+          <li class="gallery__item" data-category="film">
+            <figure>
+              <a href="images/gallery/large/film-01.jpg">
+                <img src="images/gallery/thumbs/film-01.jpg" alt="Black and white film photo of a line of Ford Broncos climbing a rocky desert trail toward sandstone domes" width="800" height="530" loading="lazy" />
+              </a>
+              <figcaption>Broncos on the trail, on film</figcaption>
+            </figure>
+          </li>
+          <li class="gallery__item" data-category="outdoors">
+            <figure>
+              <a href="images/gallery/large/outdoors-02.jpg">
+                <img src="images/gallery/thumbs/outdoors-02.jpg" alt="The Milky Way rising above pine trees at night, with a Jeep Wrangler lit on the rocks below" width="500" height="800" loading="lazy" />
+              </a>
+              <figcaption>Milky Way over a Jeep</figcaption>
+            </figure>
+          </li>
+          <li class="gallery__item" data-category="motorsport">
+            <figure>
+              <a href="images/gallery/large/motorsport-02.jpg">
+                <img src="images/gallery/thumbs/motorsport-02.jpg" alt="Rear of a black Lamborghini Huracán GT3 race car with a large wing, parked in pit lane" width="800" height="560" loading="lazy" />
+              </a>
+              <figcaption>NASA race weekend, May 2025</figcaption>
+            </figure>
+          </li>
+          <li class="gallery__item" data-category="outdoors">
+            <figure>
+              <a href="images/gallery/large/outdoors-03.jpg">
+                <img src="images/gallery/thumbs/outdoors-03.jpg" alt="Red sandstone butte catching the last evening light under a blue sky with wispy clouds" width="800" height="572" loading="lazy" />
+              </a>
+              <figcaption>Moab, 2025</figcaption>
+            </figure>
+          </li>
+          <li class="gallery__item" data-category="film">
+            <figure>
+              <a href="images/gallery/large/film-02.jpg">
+                <img src="images/gallery/thumbs/film-02.jpg" alt="Black and white film portrait of a rider in a full-face helmet, with a sport motorcycle parked on the road behind" width="530" height="800" loading="lazy" />
+              </a>
+              <figcaption>Rider, on film</figcaption>
+            </figure>
+          </li>
+          <li class="gallery__item" data-category="motorsport">
+            <figure>
+              <a href="images/gallery/large/motorsport-03.jpg">
+                <img src="images/gallery/thumbs/motorsport-03.jpg" alt="Red and blue drift cars sliding side by side in a tandem run, smoke rolling toward a packed grandstand" width="800" height="343" loading="lazy" />
+              </a>
+              <figcaption>Formula Drift, 2024</figcaption>
+            </figure>
+          </li>
+          <li class="gallery__item" data-category="downhill">
+            <figure>
+              <a href="images/gallery/large/downhill-02.jpg">
+                <img src="images/gallery/thumbs/downhill-02.jpg" alt="Downhill racer number 252 in a white helmet leaning hard into a dirt corner, trees blurred behind" width="800" height="450" loading="lazy" />
+              </a>
+              <figcaption>Pro downhill race</figcaption>
+            </figure>
+          </li>
+          <li class="gallery__item" data-category="outdoors">
+            <figure>
+              <a href="images/gallery/large/outdoors-04.jpg">
+                <img src="images/gallery/thumbs/outdoors-04.jpg" alt="Toyota FJ Cruiser and a second SUV driving a muddy wash between red rock hills and green trees" width="800" height="534" loading="lazy" />
+              </a>
+              <figcaption>Moab, 2025</figcaption>
+            </figure>
+          </li>
+          <li class="gallery__item" data-category="motorsport">
+            <figure>
+              <a href="images/gallery/large/motorsport-04.jpg">
+                <img src="images/gallery/thumbs/motorsport-04.jpg" alt="Silver Porsche 911 GT3 race car parked nose-out in front of the open door of garage number 02" width="500" height="800" loading="lazy" />
+              </a>
+              <figcaption>Garage 02</figcaption>
+            </figure>
+          </li>
+          <li class="gallery__item" data-category="film">
+            <figure>
+              <a href="images/gallery/large/film-03.jpg">
+                <img src="images/gallery/thumbs/film-03.jpg" alt="Black and white film photo of rows of tall rock spires (hoodoos) in Bryce Canyon, lit from the side" width="800" height="530" loading="lazy" />
+              </a>
+              <figcaption>Bryce Canyon, on film</figcaption>
+            </figure>
+          </li>
+          <li class="gallery__item" data-category="motorsport">
+            <figure>
+              <a href="images/gallery/large/motorsport-05.jpg">
+                <img src="images/gallery/thumbs/motorsport-05.jpg" alt="Porsche race car at night, red brake discs glowing, with long streaks of headlight behind it" width="800" height="343" loading="lazy" />
+              </a>
+              <figcaption>UMC endurance race, at night</figcaption>
+            </figure>
+          </li>
+          <li class="gallery__item" data-category="outdoors">
+            <figure>
+              <a href="images/gallery/large/outdoors-05.jpg">
+                <img src="images/gallery/thumbs/outdoors-05.jpg" alt="Rocky green headland dropping to white surf, with hazy hills along the coast in the distance" width="800" height="572" loading="lazy" />
+              </a>
+              <figcaption>Atlantic coast, Ireland</figcaption>
+            </figure>
+          </li>
+          <li class="gallery__item" data-category="motorsport">
+            <figure>
+              <a href="images/gallery/large/motorsport-06.jpg">
+                <img src="images/gallery/thumbs/motorsport-06.jpg" alt="Two white and red prototype race cars on track, one chasing the other through a corner" width="800" height="343" loading="lazy" />
+              </a>
+              <figcaption>NASA race weekend, May 2025</figcaption>
+            </figure>
+          </li>
+          <li class="gallery__item" data-category="downhill">
+            <figure>
+              <a href="images/gallery/large/downhill-03.jpg">
+                <img src="images/gallery/thumbs/downhill-03.jpg" alt="Downhill racer on a pink bike charging down a rooty dirt section between aspen trees" width="534" height="800" loading="lazy" />
+              </a>
+              <figcaption>Pro downhill race</figcaption>
+            </figure>
+          </li>
+          <li class="gallery__item" data-category="film">
+            <figure>
+              <a href="images/gallery/large/film-04.jpg">
+                <img src="images/gallery/thumbs/film-04.jpg" alt="Black and white film photo of a dark, steep butte under cloud, with a small SUV parked at its base" width="800" height="530" loading="lazy" />
+              </a>
+              <figcaption>Moab, on film</figcaption>
+            </figure>
+          </li>
+          <li class="gallery__item" data-category="motorsport">
+            <figure>
+              <a href="images/gallery/large/motorsport-07.jpg">
+                <img src="images/gallery/thumbs/motorsport-07.jpg" alt="White BMW E36 coupe with silver mesh wheels parked in front of two white roll-up garage doors" width="800" height="600" loading="lazy" />
+              </a>
+              <figcaption>BMW E36</figcaption>
+            </figure>
+          </li>
+          <li class="gallery__item" data-category="outdoors">
+            <figure>
+              <a href="images/gallery/large/outdoors-06.jpg">
+                <img src="images/gallery/thumbs/outdoors-06.jpg" alt="Wide panorama of the Milky Way arching over a dark line of pine trees" width="800" height="218" loading="lazy" />
+              </a>
+              <figcaption>Milky Way panorama</figcaption>
+            </figure>
+          </li>
+          <li class="gallery__item" data-category="motorsport">
+            <figure>
+              <a href="images/gallery/large/motorsport-08.jpg">
+                <img src="images/gallery/thumbs/motorsport-08.jpg" alt="Close-up of the rear quarter of a black Porsche race car with a white star livery and silver wheels" width="600" height="800" loading="lazy" />
+              </a>
+              <figcaption>NASA race weekend, May 2025</figcaption>
+            </figure>
+          </li>
+          <li class="gallery__item" data-category="film">
+            <figure>
+              <a href="images/gallery/large/film-05.jpg">
+                <img src="images/gallery/thumbs/film-05.jpg" alt="Black and white film photo of a road roller parked on a new street lined with houses under construction" width="800" height="530" loading="lazy" />
+              </a>
+              <figcaption>Roller, on film</figcaption>
+            </figure>
+          </li>
+          <li class="gallery__item" data-category="downhill">
+            <figure>
+              <a href="images/gallery/large/downhill-04.jpg">
+                <img src="images/gallery/thumbs/downhill-04.jpg" alt="Two riders on a forest trail, one in the air over a jump and a second rider following behind" width="800" height="534" loading="lazy" />
+              </a>
+              <figcaption>Pro downhill race</figcaption>
+            </figure>
+          </li>
+          <li class="gallery__item" data-category="outdoors">
+            <figure>
+              <a href="images/gallery/large/outdoors-07.jpg">
+                <img src="images/gallery/thumbs/outdoors-07.jpg" alt="Black Ford Bronco parked on red dirt in front of layered red rock cliffs" width="800" height="343" loading="lazy" />
+              </a>
+              <figcaption>Moab, 2025</figcaption>
+            </figure>
+          </li>
+          <li class="gallery__item" data-category="motorsport">
+            <figure>
+              <a href="images/gallery/large/motorsport-09.jpg">
+                <img src="images/gallery/thumbs/motorsport-09.jpg" alt="Silver Toyota GR Supra drift car with Rockstar livery sliding past a tire wall in thick smoke" width="800" height="343" loading="lazy" />
+              </a>
+              <figcaption>Formula Drift, 2024</figcaption>
+            </figure>
+          </li>
+          <li class="gallery__item" data-category="motorsport">
+            <figure>
+              <a href="images/gallery/large/motorsport-10.jpg">
+                <img src="images/gallery/thumbs/motorsport-10.jpg" alt="Black and green prototype race car number 29 in a garage, its yellow headlights lit" width="500" height="800" loading="lazy" />
+              </a>
+              <figcaption>Prototype in the garage</figcaption>
+            </figure>
+          </li>
+          <li class="gallery__item" data-category="film">
+            <figure>
+              <a href="images/gallery/large/film-06.jpg">
+                <img src="images/gallery/thumbs/film-06.jpg" alt="Black and white film photo of a collapsing wooden cabin in an abandoned mining town, surrounded by desert scrub" width="800" height="530" loading="lazy" />
+              </a>
+              <figcaption>Abandoned mining town, Moab, on film</figcaption>
+            </figure>
+          </li>
+          <li class="gallery__item" data-category="motorsport">
+            <figure>
+              <a href="images/gallery/large/motorsport-11.jpg">
+                <img src="images/gallery/thumbs/motorsport-11.jpg" alt="Looking down on the hood of a black race car with a large blue and gray Riot logo" width="800" height="560" loading="lazy" />
+              </a>
+              <figcaption>NASA race weekend, May 2025</figcaption>
+            </figure>
+          </li>
+          <li class="gallery__item" data-category="outdoors">
+            <figure>
+              <a href="images/gallery/large/outdoors-08.jpg">
+                <img src="images/gallery/thumbs/outdoors-08.jpg" alt="Long wall of red rock cliffs above green slopes under a heavy gray sky" width="800" height="600" loading="lazy" />
+              </a>
+              <figcaption>Moab, 2025</figcaption>
+            </figure>
+          </li>
+          <li class="gallery__item" data-category="motorsport">
+            <figure>
+              <a href="images/gallery/large/motorsport-12.jpg">
+                <img src="images/gallery/thumbs/motorsport-12.jpg" alt="Silver Porsche 911 GT3 race car number 21 under a steel canopy, mountains behind" width="800" height="533" loading="lazy" />
+              </a>
+              <figcaption>Paddock</figcaption>
+            </figure>
+          </li>
+          <li class="gallery__item" data-category="film">
+            <figure>
+              <a href="images/gallery/large/film-07.jpg">
+                <img src="images/gallery/thumbs/film-07.jpg" alt="Black and white film photo of a rider in a helmet sitting on a sport motorcycle, looking back over one shoulder" width="530" height="800" loading="lazy" />
+              </a>
+              <figcaption>Rider, on film</figcaption>
+            </figure>
+          </li>
+          <li class="gallery__item" data-category="motorsport">
+            <figure>
+              <a href="images/gallery/large/motorsport-13.jpg">
+                <img src="images/gallery/thumbs/motorsport-13.jpg" alt="Two drift cars, one a new Ford Mustang, sliding together through a corner in a cloud of dust and smoke" width="800" height="343" loading="lazy" />
+              </a>
+              <figcaption>Formula Drift, 2024</figcaption>
+            </figure>
+          </li>
+          <li class="gallery__item" data-category="outdoors">
+            <figure>
+              <a href="images/gallery/large/outdoors-09.jpg">
+                <img src="images/gallery/thumbs/outdoors-09.jpg" alt="Rear wheel and fender of a white Roush Ford Raptor pickup parked among pine trees" width="500" height="800" loading="lazy" />
+              </a>
+              <figcaption>Roush Raptor</figcaption>
+            </figure>
+          </li>
+
+        </ul>
+      </section>
+
+      <!-- Photo viewer: js/main.js fills it in and opens it when a photo is selected -->
+      <dialog class="lightbox" id="lightbox" aria-label="Photo viewer">
+        <figure class="lightbox__mat">
+          <figcaption class="lightbox__caption">
+            <span id="lightbox-caption"></span>
+            <span class="lightbox__count" id="lightbox-count"></span>
+          </figcaption>
+        </figure>
+        <button class="lightbox__btn lightbox__close" type="button" aria-label="Close photo viewer">&times;</button>
+        <button class="lightbox__btn lightbox__prev" type="button" aria-label="Previous photo">&larr;</button>
+        <button class="lightbox__btn lightbox__next" type="button" aria-label="Next photo">&rarr;</button>
+      </dialog>
+    </main>
+
+    <footer class="site-footer">
+      <p>&copy; <span id="year">2026</span> Ryan Schmelter. All rights reserved.</p>
+      <p>Contact: <a class="text-link" href="https://github.com/schmrt">github.com/schmrt</a></p>
+    </footer>
+  </body>
+</html>
