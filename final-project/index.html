@@ -1,4 +1,4 @@
-<!doctype html>
+<!DOCTYPE html>
 <html lang="en">
   <head>
     <!-- Google tag -->
@@ -16,10 +16,21 @@
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1" />
     <title>Ryan Schmelter | Photography, Writing &amp; Projects</title>
+    <meta name="author" content="Ryan Schmelter" />
     <meta
       name="description"
-      content="Personal site of Ryan Schmelter: a photography portfolio, a blog, and the status of my self-hosted services."
+      content="Personal site of Ryan Schmelter: a photography portfolio, a blog, and Roomwright, a room planner that runs in the browser."
     />
+    <meta
+      name="keywords"
+      content="Ryan Schmelter, photography, portfolio, blog, Roomwright, room planner, web development"
+    />
+
+    <!-- Site icons -->
+    <link rel="icon" href="images/icons/favicon-32.png" sizes="32x32" type="image/png" />
+    <link rel="icon" href="images/icons/favicon.svg" type="image/svg+xml" />
+    <link rel="apple-touch-icon" href="images/icons/apple-touch-icon.png" />
+
     <link rel="preconnect" href="https://fonts.googleapis.com" />
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
     <link
@@ -32,99 +43,59 @@
   <body>
     <!-- Loading screen: the logo draws itself, then the screen lifts away -->
     <div class="loader" id="loader" aria-hidden="true">
-      <svg class="logo logo--loader" viewBox="0 0 120 120" role="img">
-        <path class="logo__frame" pathLength="100" d="M16 38 V16 H38" />
-        <path class="logo__frame" pathLength="100" d="M82 16 H104 V38" />
-        <path class="logo__frame" pathLength="100" d="M104 82 V104 H82" />
-        <path class="logo__frame" pathLength="100" d="M38 104 H16 V82" />
-        <text
-          class="logo__text"
-          x="60"
-          y="75"
-          font-size="44"
-          text-anchor="middle"
-          letter-spacing="1"
-        >
-          R
-          <tspan>S</tspan>
-        </text>
+      <svg class="logo logo--loader" viewBox="-4 -4 128 128">
+        <rect class="logo__tile" width="120" height="120" rx="24" pathLength="100" />
+        <path class="logo__letters" d="M2.937431669096206 85.0V34.85422740524781H40.12378570289723Q45.73603060085641 34.85422740524781 49.48967491572522 37.14868662308673Q53.24331923059402 39.44314584092565 55.13836296237244 43.15742870809038Q57.03340669415087 46.8717115752551 57.03340669415087 51.16908482142857Q57.03340669415087 56.08453244579081 54.791423475082 59.90814475901968Q52.54944025601312 63.73175707224854 48.4765625 66.02621629008746L58.35119664495262 85.0H39.19089092110058L31.572813695790813 68.72300929300292H19.954887367893583V85.0ZM19.954887367893583 56.94169380922011H34.995551373451164Q36.96056310358965 56.94169380922011 38.307500455539355 55.55247671055029Q39.65443780748907 54.16325961188046 39.65443780748907 51.79007749863338Q39.65443780748907 50.25946525373542 39.036363429300295 49.14576049448797Q38.418289051111515 48.032055735240526 37.38038888825619 47.4096039085277Q36.34248872540087 46.78715208181487 34.995551373451164 46.78715208181487H19.954887367893583Z M92.35422028744533 85.87463556851311Q86.54958118850219 85.87463556851311 81.524821912582 85.10932944606414Q76.50006263666181 84.34402332361516 72.70853381810313 82.48542274052478Q68.91700499954446 80.6268221574344 66.7581221244078 77.31049562682216Q64.59923924927114 73.99416909620992 64.59923924927114 68.96501457725947Q64.59923924927114 68.8192419825073 64.59923924927114 68.56413994169097Q64.59923924927114 68.30903790087464 64.67212554664722 68.01749271137027H81.02484967201167Q80.95196337463557 68.30903790087464 80.95196337463557 68.56413994169097Q80.95196337463557 68.8192419825073 80.95196337463557 69.03790087463557Q80.95196337463557 71.22448979591837 82.18227553298105 72.39067055393586Q83.41258769132654 73.55685131195335 85.63852026580722 73.95772594752187Q87.8644528402879 74.35860058309038 90.72157434402332 74.35860058309038Q91.84109790679665 74.35860058309038 93.06995091563411 74.32215743440233Q94.29880392447157 74.28571428571428 95.45477063593295 74.10349854227405Q96.61073734739432 73.92128279883381 97.55096346574345 73.55685131195335Q98.49118958409257 73.19241982507289 99.05095136547922 72.5728862973761Q99.61071314686589 71.9533527696793 99.61071314686589 71.00583090379008Q99.61071314686589 69.65597525282435 98.17923409598214 68.88920998086735Q96.74775504509839 68.12244470891035 94.30170442898141 67.62681432785168Q91.85565381286443 67.131183946793 88.82943111675473 66.6909478635204Q85.80320842064503 66.25071178024781 82.54083483281705 65.61076795394497Q79.27846124498907 64.97082412764213 76.25223854887938 63.89502166659074Q73.22601585276968 62.819219205539355 70.77996523665269 61.05391521843112Q68.33391462053571 59.28861123132289 66.90243556965197 56.57870367734147Q65.47095651876822 53.868796123360056 65.47095651876822 50.01457725947522Q65.47095651876822 45.64139941690962 67.52050994784074 42.5801749271137Q69.57006337691327 39.518950437317784 73.10794930416364 37.623906705539355Q76.645835231414 35.72886297376093 81.1982927238976 34.85422740524781Q85.75075021638119 33.97959183673469 90.72157434402332 33.97959183673469Q95.80026876822157 33.97959183673469 100.26234796373906 34.85568655475583Q104.72442715925655 35.73178127277696 108.15298364044278 37.59184100537536Q111.58154012162902 39.45190073797376 113.54071525373543 42.3848446326075Q115.49989038584184 45.31778852724125 115.5377926840379 49.43148688046647V50.30612244897959H99.33084115342567V50.01457725947522Q99.33084115342567 48.63265590834548 98.5349284803207 47.483967149918Q97.73901580721574 46.335278391490526 95.98538501617165 45.62390741731961Q94.23175422512756 44.91253644314869 91.37463272139213 44.91253644314869Q88.55833181486881 44.91253644314869 86.66184672808856 45.349854227405245Q84.76536164130832 45.7871720116618 83.84408667205722 46.552478134110785Q82.92281170280611 47.31778425655976 82.92281170280611 48.19241982507288Q82.92281170280611 49.542275476038625 84.35429075368987 50.34694304619168Q85.78576980457362 51.15161061634475 88.2318204206906 51.64724099740342Q90.67787103680757 52.1428713784621 93.70409373291727 52.58310746173469Q96.73031642902697 53.023343545007286 99.99269001685497 53.60789307352405Q103.25506360468295 54.19244260204081 106.28128630079263 55.19535876571611Q109.30750899690233 56.1982749293914 111.75355961301932 57.89069261912354Q114.1996102291363 59.58311030885568 115.63108928002003 62.12829411898688Q117.06256833090379 64.67347792911808 117.06256833090379 68.38192419825073Q117.06256833090379 74.57725947521865 113.83371959274781 78.4402332361516Q110.60487085459184 82.30320699708454 105.01743149826895 84.08892128279882Q99.42999214194606 85.87463556851311 92.35422028744533 85.87463556851311Z" />
       </svg>
     </div>
 
     <header class="site-header">
-      <a class="brand" href="./" aria-label="Ryan Schmelter, home">
-        <svg class="logo logo--small" viewBox="0 0 120 120" aria-hidden="true">
-          <path
-            class="logo__frame"
-            d="M16 38 V16 H38 M82 16 H104 V38 M104 82 V104 H82 M38 104 H16 V82"
-          />
-          <text
-            class="logo__text"
-            x="60"
-            y="75"
-            font-size="44"
-            text-anchor="middle"
-            letter-spacing="1"
-          >
-            R
-            <tspan>S</tspan>
-          </text>
-        </svg>
+      <a class="brand" href="index.html" aria-label="Ryan Schmelter, home">
+        <img class="logo logo--small" src="images/icons/favicon.svg" alt="" width="36" height="36" />
         <span class="brand__name">Ryan Schmelter</span>
       </a>
-      <nav class="nav" aria-label="Main">
-        <a href="#photography">Photography</a>
-        <a href="#blog">Blog</a>
-        <a href="#status">Status</a>
+      <button class="nav-toggle" type="button" aria-expanded="false" aria-controls="site-nav">Menu</button>
+      <nav class="nav" id="site-nav" aria-label="Main">
+        <ul>
+          <li><a href="index.html" aria-current="page">Home</a></li>
+          <li><a href="photography.html">Photography</a></li>
+          <li><a href="blog.html">Blog</a></li>
+          <li><a href="roomwright.html">Roomwright</a></li>
+        </ul>
       </nav>
     </header>
 
-    <main>
+    <main id="main">
       <!-- Hero photo is set by --hero-image in css/style.css -->
-      <section class="hero">
+      <section class="hero" aria-labelledby="hero-title">
         <div class="hero__inner">
-          <p class="hero__eyebrow">
-            Photography &middot; Writing &middot; Homelab
-          </p>
-          <h1 class="hero__title">Ryan<br />Schmelter</h1>
-          <a class="button" href="#photography">See the work</a>
+          <h1 class="hero__title" id="hero-title">Ryan<br />Schmelter</h1>
+          <a class="button" href="#sections">See my work</a>
         </div>
       </section>
 
-      <section class="sections" aria-label="Sections of the site">
-        <a class="card reveal" id="photography" href="#photography">
+      <section class="sections" id="sections" aria-label="Sections of the site">
+        <a class="card reveal" href="photography.html">
           <span class="card__number">01</span>
           <h2 class="card__title">Photography</h2>
-          <p class="card__text">
-            Galleries of my favorite shots, given room to breathe.
-          </p>
-          <span class="card__link"
-            >Browse galleries <span aria-hidden="true">&rarr;</span></span
-          >
+          <span class="card__link">Browse galleries <span aria-hidden="true">&rarr;</span></span>
         </a>
-        <a class="card reveal" id="blog" href="#blog">
+        <a class="card reveal" href="blog.html">
           <span class="card__number">02</span>
           <h2 class="card__title">Blog</h2>
-          <p class="card__text">
-            Notes on school projects and whatever I've been reading up on.
-          </p>
-          <span class="card__link"
-            >Read the posts <span aria-hidden="true">&rarr;</span></span
-          >
+          <span class="card__link">Read the posts <span aria-hidden="true">&rarr;</span></span>
         </a>
-        <a class="card reveal" id="status" href="#status">
+        <a class="card reveal" href="roomwright.html">
           <span class="card__number">03</span>
-          <h2 class="card__title">Status</h2>
-          <p class="card__text">Is something I host down? Check here first.</p>
-          <span class="card__link"
-            >Check services <span aria-hidden="true">&rarr;</span></span
-          >
+          <h2 class="card__title">Roomwright</h2>
+          <span class="card__link">Try Roomwright <span aria-hidden="true">&rarr;</span></span>
         </a>
       </section>
     </main>
 
     <footer class="site-footer">
-      <p>&copy; <span id="year">2026</span> Ryan Schmelter</p>
+      <p>&copy; <span id="year">2026</span> Ryan Schmelter. All rights reserved.</p>
+      <p>Contact: <a class="text-link" href="https://github.com/schmrt">github.com/schmrt</a></p>
     </footer>
   </body>
 </html>
